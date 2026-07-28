@@ -1,0 +1,8 @@
+# VerifAI — Part B dependency scaffold (versions to be pinned in Part B Sprint 1)
+fastapi
+uvicorn
+transformers
+torch
+streamlit
+pytest
+pydantic
